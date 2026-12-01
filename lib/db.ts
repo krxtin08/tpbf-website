@@ -16,7 +16,7 @@ function create() {
     ssl: isLocal ? false : "require",
     max: isLocal ? 1 : 3,
     idle_timeout: 20,
-    prepare: isLocal ? false : true,
+    prepare: false, // works with Neon's pooled (PgBouncer) connection
   });
 }
 

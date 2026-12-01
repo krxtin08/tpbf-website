@@ -16,7 +16,7 @@ Built with Next.js (React) and a Postgres database, hosted on Vercel.
 
 ## Who is an admin
 
-Anyone who signs up or signs in with an email listed in the `ADMIN_EMAILS` setting (comma-separated) gets the admin area. To add a teammate later, add their email in Vercel → Project → Settings → Environment Variables → `ADMIN_EMAILS`, then redeploy.
+Anyone who signs up or signs in with an email listed in the `ADMIN_EMAILS` setting (comma-separated) gets the admin area. If the setting isn't set, the default in `lib/auth.ts` (kristindelrosario.08@gmail.com) is used. To add a teammate later, add their email in Vercel → Project → Settings → Environment Variables → `ADMIN_EMAILS`, then redeploy.
 
 ## Settings (environment variables)
 

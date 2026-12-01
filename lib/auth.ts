@@ -8,8 +8,11 @@ import { db, type UserRow } from "./db";
 const COOKIE = "tpbf_session";
 const SESSION_DAYS = 30;
 
+// Used when the ADMIN_EMAILS setting isn't set in Vercel.
+const DEFAULT_ADMIN_EMAILS = "kristindelrosario.08@gmail.com";
+
 export function adminEmails(): string[] {
-  return (process.env.ADMIN_EMAILS || "")
+  return (process.env.ADMIN_EMAILS || DEFAULT_ADMIN_EMAILS)
     .split(",")
     .map((e) => e.trim().toLowerCase())
     .filter(Boolean);
